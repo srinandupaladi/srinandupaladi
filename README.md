@@ -57,7 +57,7 @@ When I'm not designing backend systems, I also enjoy building **games(Horror gam
 
 I also love experimenting with game development.
 
-One of my projects is **Whisper Hello**, a small interactive game I built for fun and storytelling.
+One of my projects is **Whisper Hellow**, a small interactive game I built for fun and storytelling.
 
 If you're curious, feel free to check it out 👀
 
